@@ -277,3 +277,4 @@ This is a demonstration project showcasing agentic RAG patterns for Kubernetes m
 ## 📄 License
 
 This project is for educational purposes as part of the AI Engineering course.
+# Kubernetes-Copilot
